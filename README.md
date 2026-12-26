@@ -1,5 +1,7 @@
 # @kayces/alpha-radar-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kayces-alpha-radar-mcp-9c5be165/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kayces-alpha-radar-mcp-9c5be165)
+
 Zero-dependency Model Context Protocol (MCP) server for **Polymarket x Kalshi Settlement-Rule Mismatch Audits**, **Kalshi Quadratic Taker Fee Net Arbitrage Math**, and **SEC EDGAR Form 4 Open-Market Insider Cluster Buys (Transaction Code P Only)**.
 
 Bridges local stdio MCP clients directly to the live AlphaRadar Streamable HTTP endpoint (`https://alpha-radar.web-tools-box.com/mcp`) with zero Python or heavy SDK dependencies.

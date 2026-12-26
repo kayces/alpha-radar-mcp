@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.kayces/alpha-radar-mcp",
+  "title": "AlphaRadar Prediction Market Rule Guard & SEC Form 4 Code-P MCP",
+  "description": "Polymarket x Kalshi UMA/CFTC settlement clause mismatch audits and SEC EDGAR Form 4 Code-P insider cluster buys.",
+  "version": "1.0.0",
+  "websiteUrl": "https://alpha-radar.web-tools-box.com",
+  "repository": {
+    "url": "https://github.com/kayces/alpha-radar-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alpha-radar.web-tools-box.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@kayces/alpha-radar-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ALPHARADAR_API_KEY",
+          "description": "Optional AR-LIVE Pro Bearer API key for unlimited daily MCP requests (25 free calls/day without key).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

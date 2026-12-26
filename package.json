@@ -1,0 +1,45 @@
+{
+  "name": "@kayces/alpha-radar-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.kayces/alpha-radar-mcp",
+  "description": "Zero-dependency MCP server bridging Polymarket x Kalshi settlement-rule mismatch audits, Kalshi quadratic taker fee net arbitrage math, and SEC EDGAR Form 4 Code-P insider cluster buys.",
+  "license": "MIT",
+  "author": "kayces <kayces@users.noreply.github.com>",
+  "homepage": "https://alpha-radar.web-tools-box.com/mcp-docs/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kayces/alpha-radar-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kayces/alpha-radar-mcp/issues"
+  },
+  "bin": {
+    "alpha-radar-mcp": "./index.js"
+  },
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "server.json",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "polymarket",
+    "kalshi",
+    "sec-edgar",
+    "quant",
+    "prediction-markets",
+    "form-4",
+    "insider-trading",
+    "arbitrage",
+    "claude-mcp",
+    "cursor-mcp"
+  ]
+}

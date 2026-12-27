@@ -1,5 +1,9 @@
 # @kayces/alpha-radar-mcp
 
+[![AlphaRadar MCP server](https://glama.ai/mcp/servers/@kayces/alpha-radar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@kayces/alpha-radar-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0f172a.svg)](LICENSE)
+[![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-1d4ed8.svg)](package.json)
+
 Zero-dependency Model Context Protocol (MCP) server for **Polymarket x Kalshi Settlement-Rule Mismatch Audits**, **Kalshi Quadratic Taker Fee Net Arbitrage Math**, and **SEC EDGAR Form 4 Open-Market Insider Cluster Buys (Transaction Code P Only)**.
 
 Bridges local stdio MCP clients directly to the live AlphaRadar Streamable HTTP endpoint (`https://alpha-radar.web-tools-box.com/mcp`) with zero Python or heavy SDK dependencies.

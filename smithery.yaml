@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      alphaRadarApiKey:
+        type: string
+        description: Optional AlphaRadar Pro Bearer API key for real-time sub-minute alerts and full cluster history (free tier works without a key).
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['index.js'],
+      env: config && config.alphaRadarApiKey ? { ALPHARADAR_API_KEY: config.alphaRadarApiKey } : {}
+    })
